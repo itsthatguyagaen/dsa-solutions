@@ -1,0 +1,12 @@
+"""
+Problem: recover_binary_search_tree
+Topic: Binary search tree
+Difficulty: Medium
+
+Approach:
+Use a dictionary to remember previously
+seen numbers and their indices.
+
+Time Complexity: O(n)
+Space Complexity: O(n)
+"""
