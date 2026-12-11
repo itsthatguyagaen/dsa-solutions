@@ -26,9 +26,9 @@ I'm using this repository to practise writing efficient code, understand algorit
 
 ## Solutions
 
-| Problem | Topic  | Difficulty | Time Complexity | Space Complexity |           Solution           |
-|---------|--------|------------|-----------------|------------------|------------------------------|
-| Two Sum | Arrays |    Easy    |      O(n)       |        O(n)      | [View](01-Arrays/two_sum.py) |
+| Problem | Topic  | Difficulty | Time Complexity | Space Complexity |                     Solution                  |
+|---------|--------|------------|-----------------|------------------|-----------------------------------------------|
+|   99    | tree   |    Easy    |      O(n)       |        O(n)      | [View](/Binary%20search%20tree/problem99.py)  | 
 
 ## Progress
 
